@@ -1,0 +1,48 @@
+.why {
+    padding: 60px 0;
+    font-family: "Work Sans", sans-serif;
+}
+
+.why__title {
+    margin: 0 300px;
+    text-align: center;
+    font-size: 50px;
+    font-weight: 400;
+    max-width: 800px;
+}
+
+.why__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.why__content {
+    margin: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.why__list {
+    margin: 0 130px;
+    max-width: 700px;
+
+}
+
+.why__ul-title{
+    margin: 20px -10px;
+    font-size: 40px;
+    font-weight: 400;
+}
+
+.why__list-item {
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.why__img {
+    border-radius: 35px;
+}

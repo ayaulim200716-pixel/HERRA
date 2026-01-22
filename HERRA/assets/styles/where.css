@@ -1,0 +1,54 @@
+.where {
+    font-family: "Work Sans", sans-serif;
+}
+
+.where__title {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 30px;
+    font-weight: 400;
+}
+
+.where__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+}
+
+
+.where__list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+    list-style: none;
+
+}
+
+.where__list-item {
+    background-color: rgb(40, 39, 39);
+    width: 400px;
+    height: 120px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.where__list-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.where__icon {
+    margin: 0 10px;
+    width: 90px;
+}
+
+
+.where__list-p {
+    font-size: 30px;
+}
+

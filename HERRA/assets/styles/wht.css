@@ -1,0 +1,58 @@
+.wht::before {
+    content: "";
+    display: block;
+    width: 1110px;
+    height: 1px;
+    margin: 32px 180px;
+    background-color: rgb(142, 142, 142)
+}
+
+.wht {
+    padding: 80px 0;
+    font-family: "Work Sans", sans-serif;
+}
+
+.wht::after{
+    content: "";
+    display: block;
+    width: 1110px;
+    height: 1px;
+    margin: 32px 180px;
+    background-color: rgb(142, 142, 142)
+}
+
+.wht__wrapper {
+    text-align: center;
+}
+
+.wht__title {
+    margin: 50px;
+    font-size: 40px;
+    font-weight: 400;
+}
+
+.wht__desc {
+    margin: 0 350px;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.wht__content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.wht__content-list {
+    display: flex;
+    align-items: center;
+    max-width: 300px;
+    text-align: start;
+    gap: 20px;
+}
+
+.wht__1 {
+    line-height: 1.5;
+}

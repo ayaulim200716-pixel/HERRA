@@ -1,0 +1,30 @@
+.footer {
+    padding: 200px 0;
+    max-width: 1350px;
+    font-family: "Work Sans", sans-serif;
+}
+
+.footer__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer__info {
+    margin: 0 100px;
+    font-size: 24px;
+    max-width: 400px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin-bottom: 50px;
+}
+.footer__icon {
+    font-size: 25px;
+}
+.footer__desc {
+    margin: 0 100px;
+    font-size: 18px;
+    max-width: 280px;
+    font-weight: 300;
+    line-height: 1.5;
+    opacity: .8;
+}

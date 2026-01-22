@@ -1,0 +1,25 @@
+.header {
+    padding: 20px 200px 20px 600px;
+    color: white;
+    font-family: "Abril Fatface", serif;
+    max-width: 100%;
+}
+
+.header__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+}
+
+.header__icon {
+    font-size: 40px;
+    font-weight: 500;
+    
+}
+
+.header__info {
+    font-size: 24px;
+    font-weight: 300;
+    font-family: "Work Sans", sans-serif;
+}

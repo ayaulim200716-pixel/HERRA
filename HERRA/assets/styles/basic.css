@@ -1,0 +1,20 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background-color:#100f0f;
+    color: white;
+}
+
+.container {
+    margin: 0 auto;
+    padding: 0;
+    max-width: 1410px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
